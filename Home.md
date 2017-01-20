@@ -1,1 +1,1 @@
-Welcome to the tcadrt wiki!
+TC DRT is the Traditional Chinese Architecture Digital Research Tool (under development)
