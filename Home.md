@@ -1,3 +1,3 @@
 _tcadrt_ is the Traditional Chinese Architecture Digital Research Tool (under development)
 
-This wiki serves to document projects framework and issues as we develop the tool. A description of the project and tool elements can be found on individual pages listed on the right sidebar.
+This wiki serves to document the overall framework and issues encountered as we develop the tool. Development rationale and project elements can be found on individual pages listed on the right sidebar.
