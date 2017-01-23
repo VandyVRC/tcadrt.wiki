@@ -1,1 +1,1 @@
-![](https://commons.wikimedia.org/wiki/File%3AThe_Manichaean_Hall_03_Longxing_temple.JPG)
+(https://commons.wikimedia.org/wiki/File%3AThe_Manichaean_Hall_03_Longxing_temple.JPG)
